@@ -23,3 +23,6 @@ jobs:
 
       - name: Test getAPIKey
         run: npm run test
+
+      - name: Test for coverage
+        run: npm run test -- --coverage
