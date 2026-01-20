@@ -54,11 +54,6 @@ const testHeaders: Array<{ name: string; headers: IncomingHttpHeaders; expected:
         headers: { authorization: "ApiKey sk_test_!@#$%^&*()" },
         expected: "sk_test_!@#$%^&*()",
     },
-    {
-        name: "API THAT WILL FAIL",
-        headers: { authorization: "ApiKey FAILLLL" },
-        expected: "Fail",
-    },
 ];
 
 
